@@ -71,7 +71,7 @@ let promise3 = new Promise((resolve, reject) => {
 
     setTimeout(() => {
 
-        reject("JavaScript Loaded  ✅");
+        resolve("JavaScript Loaded  ✅");
 
     }, 3000);
 
